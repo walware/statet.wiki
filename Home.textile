@@ -41,6 +41,20 @@ Optional connector to send code to R for special use cases.
 
 h4. @r.sweave@ - Sweave Add-on
 
-Optional Add-on for Sweave.
+Optional add-on for Sweave.
 
 Requires adapted version of Texlipse.
+
+
+h2. Dependencies
+
+StatET depends on the following components of WalWare:
+ * @ecommons-coremisc@
+ * @ecommons-uimisc@
+ * @ecommons-ltk@
+ * @ecommons-edb@
+ * @rj-core@
+ * @rj-client@ (not yet graphics)
+
+The Sweave add-on additional depends on the following components of WalWare:
+ * @texlipse@
