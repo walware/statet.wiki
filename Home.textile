@@ -1,1 +1,42 @@
-Welcome to the statet wiki!
+h2. Bundles / Plug-ins
+
+h4. @statet.base.*@ - StatET Base
+
+Common (not R specific) parts of the StatET IDE. Since 0.9.0 numerous packages are moved to the @ecommons@ components.
+
+h4. @statet.nico.*@ - New Integrated Console
+
+Framework of the New Integrated Console (NICo).
+Based on the common Eclipse Console. Used for the R Console.
+The UI (input line) requires the LTK framework.
+
+h4. @statet.r.core@ - R Core
+
+ * R LTK model and builder
+ * R AST
+ * R lexer and parser
+ * R refactoring operations
+ * REnv/R environment model
+ * R help model, indexer and abstract servlet
+ * Controllers for NICo based R consoles (RTerm and RJ)
+
+h4. @statet.r.ui@ - R UI
+
+The GUI of StatET-R. Editors, views, console UI, wizards ...
+
+h4. @statet.r.doc@ - User Documentation for StatET-R
+
+Eclipse help topics, contexts and cheat sheets.
+
+h4. @r.launching.winrgui@ - Connector for the Windows R GUI
+
+Optional connector to send code to R for special use cases.
+
+h4. @r.xterm@ - Connector for XTerm
+
+Optional connector to send code to R for special use cases.
+
+h4. @r.sweave@ - Sweave Add-on
+
+Optional Add-on for Sweave.
+Requires adapted version of Texlipse.
