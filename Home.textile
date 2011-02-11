@@ -8,6 +8,7 @@ h4. @statet.nico.*@ - New Integrated Console
 
 Framework of the New Integrated Console (NICo).
 Based on the common Eclipse Console. Used for the R Console.
+
 The UI (input line) requires the LTK framework.
 
 h4. @statet.r.core@ - R Core
@@ -19,6 +20,8 @@ h4. @statet.r.core@ - R Core
  * REnv/R environment model
  * R help model, indexer and abstract servlet
  * Controllers for NICo based R consoles (RTerm and RJ)
+
+R help requires Lucene. R console requires NICo. Persistence of R model requires Embedded-DB (Derby).
 
 h4. @statet.r.ui@ - R UI
 
@@ -39,4 +42,5 @@ Optional connector to send code to R for special use cases.
 h4. @r.sweave@ - Sweave Add-on
 
 Optional Add-on for Sweave.
+
 Requires adapted version of Texlipse.
