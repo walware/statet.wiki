@@ -33,11 +33,18 @@ Eclipse help topics, contexts and cheat sheets.
 
 h4. @r.launching.winrgui@ - Connector for the Windows R GUI
 
-Optional connector to send code to R for special use cases.
+Optional connector to send code to the Windows R GUI for special use cases.
+Uses .NET to send the code to the GUI window.
 
 h4. @r.xterm@ - Connector for XTerm
 
-Optional connector to send code to R for special use cases.
+Optional connector to send code to R in an XTerm window on Linux for special use cases.
+For use in combination with the funnel.pl script (see homepage).
+
+h4. @r.rserve@ - External Tool Console for RServe
+
+Console simulation using RServe.
+Prototype only, development discontinued.
 
 h4. @r.sweave@ - Sweave Add-on
 
