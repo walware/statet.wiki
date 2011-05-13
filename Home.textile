@@ -19,13 +19,27 @@ h4. @statet.r.core@ - R Core
  * R refactoring operations
  * REnv/R environment model
  * R help model, indexer and abstract servlet
- * Controllers for NICo based R consoles (RTerm and RJ)
 
-R help requires Lucene. R console requires NICo. Persistence of R model requires Embedded-DB (Derby).
+R help requires Lucene. Persistence of R model requires Embedded-DB (Derby).
 
 h4. @statet.r.ui@ - R UI
 
-The GUI of StatET-R. Editors, views, console UI, wizards ...
+The GUI of StatET-R. Editors, views, wizards ...
+
+h4. @statet.r.console.core@ - R Console Core
+
+(since 0.10)
+ * Controllers for NICo based R consoles (RTerm and RJ)
+
+R console requires NICo. 
+
+h4. @statet.r.console.ui@ - R Console UI
+
+(since 0.10)
+ * Launching for R consoles
+ * R console UI
+ * R console tools (wizards etc.)
+ * Launching for R CMD
 
 h4. @statet.r.doc@ - User Documentation for StatET-R
 
