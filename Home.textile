@@ -1,0 +1,9 @@
+h1. StatET
+
+Eclipse based IDE for R ("Homepage":http://www.walware.de/goto/statet)
+
+The wiki is directed at developers.
+
+* [[Plugins]]: Bundles / Plug-ins and Dependencies
+* [[Changes]]: Important Changes
+
