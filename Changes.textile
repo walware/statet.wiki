@@ -1,0 +1,9 @@
+h2. Important Changes
+
+h4. 0.10
+
+* The R console is refactored into separate plug-ins (@de.walware.statet.r.console.*@)
+  The plug-in @de.walware.statet.r.core@ is independent of NiCo now
+
+* The resource mappings are made avaiable as OSGI service.
+  Its interface is independent of of NiCo.
