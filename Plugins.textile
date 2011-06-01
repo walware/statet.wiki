@@ -22,9 +22,17 @@ h4. @statet.r.core@ - R Core
 
 R help requires Lucene. Persistence of R model requires Embedded-DB (Derby).
 
+h4. @statet.base.ui@ - Base UI
+
+ * StatET perspective
+
 h4. @statet.r.ui@ - R UI
 
 The GUI of StatET-R. Editors, views, wizards ...
+ * R-Script editor
+ * R Documenation editor
+ * R Help view
+ * Object Browser
 
 h4. @statet.r.console.core@ - R Console Core
 
