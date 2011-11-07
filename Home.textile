@@ -6,4 +6,4 @@ The wiki is directed at developers.
 
 * [[Plugins]]: Bundles / Plug-ins and Dependencies
 * [[Changes]]: Important Changes
-
+* [[Properties]]: Properties for advanced configuration
