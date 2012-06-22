@@ -110,4 +110,5 @@ StatET depends on the following components of WalWare:
  * @rj-client@ (not yet graphics)
 
 The Sweave add-on additional depends on the following components of WalWare:
+ * @docmlet@
  * @texlipse@
