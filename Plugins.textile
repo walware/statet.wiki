@@ -33,6 +33,9 @@ The GUI of StatET-R. Editors, views, wizards ...
  * R Documenation editor
  * R Help view
  * Object Browser
+ * R Data viewer
+ * Preference pages for the UI components
+ * Preference pages for core packages like R environments
 
 h4. @statet.r.console.core@ - R Console Core
 
@@ -49,31 +52,52 @@ h4. @statet.r.console.ui@ - R Console UI
  * R console tools (wizards etc.)
  * Launching for R CMD
 
+h4. @statet.r.debug.core@ - R Debug Core
+
+(since 2.0)
+Contributes the R debug model implementation to the Eclipse debug framework
+
+h4. @statet.r.debug.ui@ - R Debug Core
+
+(since 2.0)
+Contributes the debug model presentation for the R debug model and
+ * Debug modes for the launch configurations
+ * Debug Actions, hovers etc. to the R editor
+
 h4. @statet.r.doc@ - User Documentation for StatET-R
 
 Eclipse help topics, contexts and cheat sheets.
 
-h4. @r.launching.winrgui@ - Connector for the Windows R GUI
+h4. @statet.r.launching.winrgui@ - Connector for the Windows R GUI
 
 Optional connector to send code to the Windows R GUI for special use cases.
 Uses .NET to send the code to the GUI window.
 
-h4. @r.xterm@ - Connector for XTerm
+h4. @statet.r.xterm@ - Connector for XTerm
 
 Optional connector to send code to R in an XTerm window on Linux for special use cases.
 For use in combination with the funnel.pl script (see homepage).
 
-h4. @r.rserve@ - External Tool Console for RServe
+h4. @statet.r.rserve@ - External Tool Console for RServe
 
 Console simulation using RServe.
 Prototype only, development discontinued.
 
-h4. @r.sweave@ - Sweave Add-on
+h4. @statet.r.sweave@ - Sweave Add-on
 
 Optional add-on for Sweave.
 
 Requires adapted version of Texlipse.
 
+h4. @statet.r.sweave.debug@ - Sweave Debug Add-on
+
+(since 3.0)
+Allows debugging of R code in Sweave files (depends on @statet.r.debug.*@).
+
+h4. @statet.r.sweave.doc@ - User Documentation for Sweave Add-on
+
+(since 3.0)
+Eclipse help topics, contexts and cheat sheets.
 
 h2. Dependencies
 
