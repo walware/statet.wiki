@@ -7,3 +7,5 @@ The wiki is directed at developers.
 * [[Plugins]]: Bundles / Plug-ins and Dependencies
 * [[Changes]]: Important Changes
 * [[Properties]]: Properties for advanced configuration
+
+Team Project Sets for import in Eclipse are available for "download":/walware/statet/downloads.
