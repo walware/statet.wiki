@@ -1,4 +1,0 @@
-h2. Java Properties
-
-| Property                                       | Component    | Version    | Description | Default |
-| @de.walware.statet.r.console.rmiRegistryPort@  | StatET-R     | 2.0.2-     | Allows to use an external local RMI registry for the local RJ/R Console instead of the integrated registry managed automatically by StatET. The value must be set to the port number of the registry. | not set |
